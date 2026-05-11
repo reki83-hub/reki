@@ -1,0 +1,149 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITFIT - Cardio Exercise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #000; color: #fff; }
+        .text-gradient { background: linear-gradient(to right, #10b981, #34d399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+    <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-extrabold tracking-tighter">FITFIT</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest text-gray-400">
+            <a href="#" class="hover:text-white transition">Home</a>
+            <a href="#" class="hover:text-white transition">Exercise</a>
+            <a href="#" class="hover:text-white transition">About Us</a>
+            <a href="#" class="hover:text-white transition">Contact</a>
+        </div>
+    </nav>
+
+    <section class="relative max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 z-10">
+            <span class="inline-block bg-zinc-800 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full mb-6">NEW - DAILY MUSCLE CORE WORKOUT</span>
+            <h1 class="text-7xl md:text-8xl font-extrabold leading-tight mb-6">
+                Cardio<br>Exercise
+            </h1>
+            <p class="text-gray-400 max-w-md mb-8">
+                Learn how to burn fat and improve your fitness with the best cardio exercises at home or at the gym.
+            </p>
+            <div class="flex space-x-4">
+                <button class="bg-emerald-500 text-black px-8 py-3 font-bold rounded-sm hover:bg-emerald-400 transition">Get Started</button>
+                <button class="border border-zinc-700 px-8 py-3 font-bold rounded-sm hover:bg-zinc-900 transition">Preview</button>
+            </div>
+        </div>
+
+        <div class="md:w-1/2 mt-12 md:mt-0 relative">
+            <img src="image/image 1.png" alt="Fitness Model" class="rounded-lg">
+            <div class="absolute top-10 right-0 space-y-4">
+                <div class="bg-zinc-900/80 backdrop-blur p-4 rounded border border-zinc-800">
+                    <p class="text-yellow-500 text-xl font-bold">38:14</p>
+                    <p class="text-[10px] text-gray-400 uppercase">Time</p>
+                </div>
+                <div class="bg-zinc-900/80 backdrop-blur p-4 rounded border border-zinc-800">
+                    <p class="text-rose-500 text-xl font-bold">165</p>
+                    <p class="text-[10px] text-gray-400 uppercase">Est Calories</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-8 py-20">
+        <div class="flex justify-between items-end mb-10">
+            <h2 class="text-2xl font-bold">Popular Exercises</h2>
+            <a href="#" class="text-xs text-gray-500 uppercase tracking-widest border-b border-gray-800">See All Exercises</a>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/Group 6.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">Treadmill</h3>
+                    <p class="text-xs text-gray-300">25 Minutes</p>
+                </div>
+            </div>
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/image 7.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">Stretching</h3>
+                    <p class="text-xs text-gray-300">15 Minutes</p>
+                </div>
+            </div>
+            <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/image 2.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">Yoga</h3>
+                    <p class="text-xs text-gray-300">40 Minutes</p>
+                </div>
+            </div>
+            <!--  -->
+             <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/image 12.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">Running</h3>
+                    <p class="text-xs text-gray-300">40 Minutes</p>
+                </div>
+            </div>
+             <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/image 6.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">Lifting</h3>
+                    <p class="text-xs text-gray-300">58 Minutes</p>
+                </div>
+            </div>
+             <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                <img src="image/image 3.png" class="w-full h-64 object-cover brightness-75 transition group-hover:scale-105">
+                <div class="absolute bottom-4 left-4">
+                    <h3 class="text-xl font-bold">PushUp</h3>
+                    <p class="text-xs text-gray-300">30 Minutes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-zinc-950 py-24">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-12">
+            <div class="md:w-1/2">
+                <div class="relative inline-block mb-8">
+                    <h2 class="text-6xl font-extrabold relative z-10 leading-tight">Workout Program <br> Made For You</h2>
+                    <div class="absolute bottom-2 left-0 w-full h-4 bg-yellow-400 -z-0 transform -rotate-1"></div>
+                </div>
+                <p class="text-gray-400 mb-8 max-w-sm">
+                    Personalized training routines designed to help you reach your goals faster than ever before.
+                </p>
+                <button class="bg-emerald-500 text-black px-10 py-3 font-bold rounded-sm">Get Started</button>
+            </div>
+
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <img src="image/image 9.png" class="w-full h-48 object-cover">
+                <img src="image/image 10.png" class="w-full h-64 object-cover -mt-12">
+                <img src="image/image 11.png" class="w-full h-48 object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-8 py-20 divide-y divide-zinc-800">
+        <div class="group flex justify-between items-center py-10 cursor-pointer">
+            <div class="flex items-center space-x-8">
+                <span class="text-zinc-700 font-bold">01</span>
+                <h3 class="text-3xl font-bold group-hover:text-emerald-400 transition">Workout at Home</h3>
+            </div>
+            <!-- <span class="text-2xl group-hover"  -->
+
+      <section class="max-w-7xl mx-auto px-8 py-20 divide-y divide-zinc-800">
+        <div class="group flex justify-between items-center py-10 cursor-pointer">
+            <div class="flex items-center space-x-8">
+                <span class="text-zinc-700 font-bold">02</span>
+                <h3 class="text-3xl font-bold group-hover:text-emerald-400 transition">Stay Strong and Fit</h3>
+                <p class=""></p>
+            </div>
+            <span class="text-2xl group-hover" 
+
+
+
+          
