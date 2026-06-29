@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emeka Auto Repair</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+}
+
+.navbar{
+background:#111;
+}
+
+.navbar-brand{
+font-weight:bold;
+font-size:28px;
+color:#ffc107 !important;
+}
+
+.nav-link{
+color:white !important;
+margin-left:15px;
+}
+
+.nav-link:hover{
+color:#ffc107 !important;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:20px;
+}
+
+.btn-warning{
+padding:12px 25px;
+font-weight:bold;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-weight:bold;
+}
+
+.card{
+transition:.3s;
+border:none;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.about{
+padding:80px 0;
+}
+
+.services{
+padding:80px 0;
+background:#f8f9fa;
+}
+
+.icon{
+font-size:45px;
+color:#ffc107;
+margin-bottom:15px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:30px;
+text-decoration:none;
+z-index:999;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">
+Emeka Auto Repair
+</a>
+
+<button class="navbar-toggler bg-warning"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#services">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#booking">Booking</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<h1>Motor Engineering Services</h1>
+
+<p>
+30+ Years of Trusted Automobile Repair &
+Maintenance.
+</p>
+
+<h4>
+We Repair
+<span id="typing" class="text-warning"></span>
+</h4>
+
+<br>
+
+<a href="#booking" class="btn btn-warning">
+Book Service
+</a>
+
+<a href="#contact" class="btn btn-outline-light ms-2">
+Call Now
+</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about" id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+About Us
+</h2>
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80"
+class="img-fluid rounded">
+
+</div>
+
+<div class="col-md-6">
+
+<h3>Welcome to Emeka Auto Repair</h3>
+
+<p>
+
+Emeka Auto Repair has been providing quality automobile repair
+services for over 30 years. We specialize in engine replacement,
+oil servicing, brake repairs, vehicle maintenance and diagnostics.
+
+</p>
+
+<p>
+
+Our experienced mechanics work on Toyota, Honda,
+Lexus, Nissan, Hyundai, BMW, Mercedes-Benz,
+Ford and many other vehicles.
+
+</p>
+
+<ul>
+
+<li>✔ 30+ Years Experience</li>
+
+<li>✔ Genuine Spare Parts</li>
+
+<li>✔ Professional Mechanics</li>
+
+<li>✔ Affordable Prices</li>
+
+<li>✔ Monday - Saturday</li>
+
+<li>✔ 8:00AM - 8:00PM</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section class="services" id="services">
+
+<div class="container">
+
+<h2 class="section-title">
+Our Services
+</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-cogs"></i>
+</div>
+
+<h4>Engine Replacement</h4>
+
+<p>
+Professional engine replacement and repairs.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-oil-can"></i>
+</div>
+
+<h4>Oil Change</h4>
+
+<p>
+Complete engine oil and filter servicing.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-car"></i>
+</div>
+
+<h4>Vehicle Servicing</h4>
+
+<p>
+Routine servicing to keep your vehicle healthy.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-car-battery"></i>
+</div>
+
+<h4>Battery Replacement</h4>
+
+<p>
+Battery testing, replacement and charging services.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-tools"></i>
+</div>
+
+<h4>Brake Repair</h4>
+
+<p>
+Brake inspection, repairs and replacement.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+<i class="fas fa-wrench"></i>
+</div>
+
+<h4>Car Maintenance</h4>
+
+<p>
+Complete maintenance for all vehicle brands.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Booking Section -->
+
+<section class="py-5" id="booking">
+
+<div class="container">
+
+<h2 class="section-title">
+Book a Service
+</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-8">
+
+<form id="bookingForm">
+
+<div class="mb-3">
+
+<label class="form-label">
+Full Name
+</label>
+
+<input
+type="text"
+class="form-control"
+id="name"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Phone Number
+</label>
+
+<input
+type="tel"
+class="form-control"
+id="phone"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Vehicle Brand
+</label>
+
+<select class="form-select" id="vehicle">
+
+<option>Toyota</option>
+<option>Honda</option>
+<option>Lexus</option>
+<option>BMW</option>
+<option>Mercedes-Benz</option>
+<option>Hyundai</option>
+<option>Nissan</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Required Service
+</label>
+
+<select class="form-select" id="service">
+
+<option>Engine Replacement</option>
+<option>Oil Change</option>
+<option>Brake Repair</option>
+<option>Battery Replacement</option>
+<option>Vehicle Servicing</option>
+<option>Car Maintenance</option>
+
+</select>
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Preferred Date
+</label>
+
+<input
+type="date"
+class="form-control"
+id="date">
+
+</div>
+
+<button
+class="btn btn-warning w-100"
+type="submit">
+
+Book Appointment
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Weather API -->
+
+<section class="py-5 bg-light">
+
+<div class="container text-center">
+
+<h2 class="section-title">
+Workshop Weather
+</h2>
+
+<h4 id="weather">
+Loading Weather...
+</h4>
+
+<p>
+Current weather helps customers prepare before visiting the workshop.
+</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="py-5" id="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Contact Us
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<h4>Emeka Auto Repair</h4>
+
+<p>
+
+<i class="fas fa-phone text-warning"></i>
+
+08037462529
+
+</p>
+
+<p>
+
+<i class="fab fa-whatsapp text-success"></i>
+
+08037462529
+
+</p>
+
+<p>
+
+<i class="fas fa-clock text-warning"></i>
+
+Monday - Saturday
+
+8:00 AM - 8:00 PM
+
+</p>
+
+</div>
+
+<div class="col-md-6">
+
+<iframe>
+<div class="col-md-6">
+
+<h4 class="mb-3">Our Location</h4>
+
+<iframe
+src="https://www.google.com/maps?q=Okpanam%20Rd,%20Central%20Core%20Area,%20Asaba%20320108,%20Delta&output=embed"
+width="100%"
+height="300"
+style="border:0;"
+allowfullscreen=""
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-4">
+
+<h5>Emeka Auto Repair</h5>
+
+<p>Keeping Your Vehicle in Perfect Condition Since 1996.</p>
+
+<p>
+<i class="fas fa-phone"></i> 08037462529
+</p>
+
+<p>
+<i class="fas fa-clock"></i> Monday – Saturday | 8:00 AM – 8:00 PM
+</p>
+
+<hr>
+
+<small>
+© 2026 Emeka Auto Repair. All Rights Reserved.
+<br>
+Website Designed & Developed by <strong>Emeka Praise</strong>
+</small>
+
+</footer>
+
+<!-- WhatsApp Floating Button -->
+
+<a
+
+href="https://wa.me/2348037462529"
+
+target="_blank"
+
+class="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// ==========================
+// Typing Effect
+// ==========================
+
+const cars = [
+"Toyota",
+"Honda",
+"Lexus",
+"Nissan",
+"Hyundai",
+"Kia",
+"BMW",
+"Mercedes-Benz",
+"Ford",
+"Mazda"
+];
+
+let index = 0;
+let letter = 0;
+let typing = document.getElementById("typing");
+
+function typeEffect(){
+
+if(letter < cars[index].length){
+
+typing.innerHTML += cars[index].charAt(letter);
+
+letter++;
+
+setTimeout(typeEffect,120);
+
+}else{
+
+setTimeout(eraseEffect,1500);
+
+}
+
+}
+
+function eraseEffect(){
+
+if(letter > 0){
+
+typing.innerHTML = cars[index].substring(0,letter-1);
+
+letter--;
+
+setTimeout(eraseEffect,60);
+
+}else{
+
+index++;
+
+if(index >= cars.length){
+
+index = 0;
+
+}
+
+setTimeout(typeEffect,200);
+
+}
+
+}
+
+typeEffect();
+
+
+// ==========================
+// Booking Form Validation
+// ==========================
+
+document
+.getElementById("bookingForm")
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+const name =
+document.getElementById("name").value;
+
+const phone =
+document.getElementById("phone").value;
+
+if(name==="" || phone===""){
+
+alert("Please fill all required fields.");
+
+return;
+
+}
+
+alert("Thank you! Your booking has been received.");
+
+this.reset();
+
+});
+
+
+// ==========================
+// Weather API
+// ==========================
+
+// Replace YOUR_API_KEY with your OpenWeatherMap API key
+// https://openweathermap.org/api
+
+const apiKey="defdc4cb6672d14163c4e1000848ee46";
+
+const city="Asaba";
+
+fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`)
+
+.then(response=>response.json())
+
+.then(data=>{
+
+document.getElementById("weather").innerHTML=
+
+`${data.name}: ${data.main.temp}°C | ${data.weather[0].main}`;
+
+})
+
+.catch(()=>{
+
+document.getElementById("weather").innerHTML=
+
+"Unable to load weather.";
+
+});
+
+</script>
+
+</body>
+
+</html>
